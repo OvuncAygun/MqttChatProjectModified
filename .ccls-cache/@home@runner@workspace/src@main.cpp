@@ -6,6 +6,7 @@
 #include <ctime>
 #include <iomanip>
 #include <sstream>
+#include <limits>
 
 std::string getCurrentTime() {
     auto now = std::chrono::system_clock::now();
@@ -59,7 +60,12 @@ int main(int argc, char* argv[]) {
         printMenu();
         
         int choice;
-        std::cin >> choice;
+        if (!(std::cin >> choice)) {
+            std::cin.clear();
+            std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+            std::cout << "Invalid input. Please enter a number." << std::endl;
+            continue;
+        }
         std::cin.ignore();
         
         switch (choice) {
