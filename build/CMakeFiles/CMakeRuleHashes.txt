@@ -8,12 +8,12 @@ d5f03eb0d1449f2ae16da5b14ba9e50c paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-m
 3a10a63236eaee7ce6b93b3d4246b4e3 paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download
 38fcca7b7c68f060e5756cce14f4575b paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install
 a114395e05c890f2b012617f56ae526c paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir
-5ad61d1c8ff9c8db82580314ba0a1121 paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch
-0ca85d2226d23c37a67dd6a204c8bac2 paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update
+61f021b15955cfb688ed2093ea9627d4 paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected
+c295c52a4766a0a863e16dc67bc29c68 paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected
 a5d44c1a4cac1173e9196aad497c49e3 paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-build
 ebbbd74b48680813061f17f7e4a106b0 paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-configure
 e60bbd2cb5d9af30dfdc3573b8a1d78a paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-download
 7c50975d4bbf5d0e850e7a6a3c8fd9ce paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-install
 69b7074fa3332cf15537d8cbdd69e62f paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-mkdir
-daf060c98c9cd8a08c8f4ba585d09513 paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-patch
-470bf0696a095a45238122668434376e paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-update
+0cf8631fed8bff13f3d510b8a6e790c9 paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-patch_disconnected
+e231848e90f27d1e047d14e21413548b paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-update_disconnected

@@ -21,6 +21,7 @@ ExternalProject_Add(
     paho-mqtt-c
     GIT_REPOSITORY https://github.com/eclipse/paho.mqtt.c.git
     GIT_TAG v1.3.13
+    UPDATE_DISCONNECTED TRUE
     CMAKE_ARGS
         -DCMAKE_INSTALL_PREFIX=${EXTERNAL_DIR}/install
         -DOPENSSL_ROOT_DIR=${OPENSSL_ROOT_DIR}
@@ -37,6 +38,7 @@ ExternalProject_Add(
     DEPENDS paho-mqtt-c
     GIT_REPOSITORY https://github.com/eclipse/paho.mqtt.cpp.git
     GIT_TAG v1.2.0
+    UPDATE_DISCONNECTED TRUE
     CMAKE_ARGS
         -DCMAKE_INSTALL_PREFIX=${EXTERNAL_DIR}/install
         -DCMAKE_PREFIX_PATH=${EXTERNAL_DIR}/install

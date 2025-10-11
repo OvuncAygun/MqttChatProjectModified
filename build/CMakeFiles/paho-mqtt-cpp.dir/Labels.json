@@ -26,10 +26,10 @@
 			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-mkdir.rule"
 		},
 		{
-			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-patch.rule"
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-patch_disconnected.rule"
 		},
 		{
-			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-update.rule"
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-update_disconnected.rule"
 		}
 	],
 	"target" : 

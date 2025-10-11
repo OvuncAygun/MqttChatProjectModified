@@ -9,5 +9,5 @@
 /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download.rule
 /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install.rule
 /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir.rule
-/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch.rule
-/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected.rule

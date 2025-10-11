@@ -6,8 +6,8 @@ file(REMOVE_RECURSE
   "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download"
   "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install"
   "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir"
-  "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch"
-  "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update"
+  "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected"
+  "paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected"
 )
 
 # Per-language clean rules from dependency scanning.

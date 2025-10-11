@@ -71,8 +71,8 @@ CMakeFiles/paho-mqtt-c: CMakeFiles/paho-mqtt-c-complete
 CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install
 CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir
 CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download
-CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update
-CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch
+CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected
+CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected
 CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure
 CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-build
 CMakeFiles/paho-mqtt-c-complete: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install
@@ -87,7 +87,7 @@ paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-build: paho-mqtt-c-prefix/s
 	cd /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-build && /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E touch /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-build
 
 paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure: paho-mqtt-c-prefix/tmp/paho-mqtt-c-cfgcmd.txt
-paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch
+paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/runner/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Performing configure step for 'paho-mqtt-c'"
 	cd /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-build && /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -DCMAKE_INSTALL_PREFIX=/home/runner/workspace/external/install -DOPENSSL_ROOT_DIR=/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1 -DPAHO_WITH_SSL=ON -DPAHO_ENABLE_TESTING=OFF -DPAHO_HIGH_PERFORMANCE=ON "-GUnix Makefiles" -S /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c -B /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-build
 	cd /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-build && /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E touch /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure
@@ -108,17 +108,18 @@ paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir:
 	/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -Dcfgdir= -P /home/runner/workspace/build/paho-mqtt-c-prefix/tmp/paho-mqtt-c-mkdirs.cmake
 	/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E touch /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir
 
-paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch-info.txt
-paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/runner/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'paho-mqtt-c'"
+paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch-info.txt
+paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/runner/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "No patch_disconnected step for 'paho-mqtt-c'"
 	/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E echo_append
-	/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E touch /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch
+	/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E touch /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected
 
-paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update: paho-mqtt-c-prefix/tmp/paho-mqtt-c-gitupdate.cmake
-paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update-info.txt
-paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/runner/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Performing update step for 'paho-mqtt-c'"
-	cd /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c && /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /home/runner/workspace/build/paho-mqtt-c-prefix/tmp/paho-mqtt-c-gitupdate.cmake
+paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected: paho-mqtt-c-prefix/tmp/paho-mqtt-c-gitupdate.cmake
+paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update-info.txt
+paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/runner/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Performing disconnected update step for 'paho-mqtt-c'"
+	cd /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c && /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -Dcan_fetch=NO -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /home/runner/workspace/build/paho-mqtt-c-prefix/tmp/paho-mqtt-c-gitupdate.cmake
+	cd /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c && /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E touch /home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected
 
 CMakeFiles/paho-mqtt-c.dir/codegen:
 .PHONY : CMakeFiles/paho-mqtt-c.dir/codegen
@@ -130,8 +131,8 @@ paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure
 paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download
 paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install
 paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir
-paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch
-paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update
+paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch_disconnected
+paho-mqtt-c: paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update_disconnected
 paho-mqtt-c: CMakeFiles/paho-mqtt-c.dir/build.make
 .PHONY : paho-mqtt-c
 
