@@ -1,0 +1,13 @@
+build/
+external/
+*.o
+*.so
+*.a
+*.out
+mqtt_client
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
