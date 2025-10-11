@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/runner/workspace/build/CMakeFiles/paho-mqtt-cpp"
+		},
+		{
+			"file" : "/home/runner/workspace/build/CMakeFiles/paho-mqtt-cpp.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/CMakeFiles/paho-mqtt-cpp-complete.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-build.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-configure.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-download.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-install.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-mkdir.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-patch.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-stamp/paho-mqtt-cpp-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"paho-mqtt-cpp"
+		],
+		"name" : "paho-mqtt-cpp"
+	}
+}

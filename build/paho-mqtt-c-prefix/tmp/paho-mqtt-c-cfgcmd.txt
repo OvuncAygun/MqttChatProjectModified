@@ -1,0 +1,1 @@
+cmd='/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake;-DCMAKE_INSTALL_PREFIX=/home/runner/workspace/external/install;-DOPENSSL_ROOT_DIR=/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1;-DPAHO_WITH_SSL=ON;-DPAHO_ENABLE_TESTING=OFF;-DPAHO_HIGH_PERFORMANCE=ON;-GUnix Makefiles;-S;<SOURCE_DIR><SOURCE_SUBDIR>;-B;<BINARY_DIR>'

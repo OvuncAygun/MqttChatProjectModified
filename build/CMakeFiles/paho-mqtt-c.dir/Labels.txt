@@ -1,0 +1,13 @@
+# Target labels
+ paho-mqtt-c
+# Source files and their labels
+/home/runner/workspace/build/CMakeFiles/paho-mqtt-c
+/home/runner/workspace/build/CMakeFiles/paho-mqtt-c.rule
+/home/runner/workspace/build/CMakeFiles/paho-mqtt-c-complete.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-build.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch.rule
+/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update.rule

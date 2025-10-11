@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/runner/workspace/build/CMakeFiles/paho-mqtt-c"
+		},
+		{
+			"file" : "/home/runner/workspace/build/CMakeFiles/paho-mqtt-c.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/CMakeFiles/paho-mqtt-c-complete.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-build.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-configure.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-download.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-install.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-mkdir.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-patch.rule"
+		},
+		{
+			"file" : "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c-stamp/paho-mqtt-c-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"paho-mqtt-c"
+		],
+		"name" : "paho-mqtt-c"
+	}
+}

@@ -7,6 +7,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # Add external dependencies directory
 set(EXTERNAL_DIR ${CMAKE_CURRENT_SOURCE_DIR}/external)
 
+# Find OpenSSL
+execute_process(
+    COMMAND pkg-config --variable=prefix openssl
+    OUTPUT_VARIABLE OPENSSL_ROOT_DIR
+    OUTPUT_STRIP_TRAILING_WHITESPACE
+)
+
 # Download and build Paho MQTT C library
 include(ExternalProject)
 
@@ -16,6 +23,7 @@ ExternalProject_Add(
     GIT_TAG v1.3.13
     CMAKE_ARGS
         -DCMAKE_INSTALL_PREFIX=${EXTERNAL_DIR}/install
+        -DOPENSSL_ROOT_DIR=${OPENSSL_ROOT_DIR}
         -DPAHO_WITH_SSL=ON
         -DPAHO_ENABLE_TESTING=OFF
         -DPAHO_HIGH_PERFORMANCE=ON
