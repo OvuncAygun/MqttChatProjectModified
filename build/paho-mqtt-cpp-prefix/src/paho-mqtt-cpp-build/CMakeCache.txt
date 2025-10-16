@@ -133,7 +133,7 @@ CMAKE_INSTALL_SYSCONFDIR:PATH=etc
 CMAKE_LINKER:FILEPATH=/nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/ld
 
 //Path to a program.
-CMAKE_MAKE_PROGRAM:FILEPATH=/nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make
+CMAKE_MAKE_PROGRAM:FILEPATH=/nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make
 
 //Flags used by the linker during the creation of modules during
 // all build types.
@@ -504,7 +504,7 @@ CMAKE_STRIP-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_TAPI
 CMAKE_TAPI-ADVANCED:INTERNAL=1
 //uname command
-CMAKE_UNAME:INTERNAL=/nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/uname
+CMAKE_UNAME:INTERNAL=/nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/uname
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CPACK_SOURCE_RPM

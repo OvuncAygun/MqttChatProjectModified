@@ -39,8 +39,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS"
-      binary: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS"
+      source: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU"
+      binary: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU"
     cmakeVariables:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
       CMAKE_CXX_FLAGS: ""
@@ -50,14 +50,14 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS'
+        Change Dir: '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU'
         
-        Run Build Command(s): /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E env VERBOSE=1 /nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make -f Makefile cmTC_baf63/fast
-        make[3]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS'
-        /nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make  -f CMakeFiles/cmTC_baf63.dir/build.make CMakeFiles/cmTC_baf63.dir/build
-        make[4]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS'
-        Building CXX object CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o
-        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++   -v -MD -MT CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -c /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E env VERBOSE=1 /nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make -f Makefile cmTC_3de26/fast
+        make[3]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU'
+        /nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make  -f CMakeFiles/cmTC_3de26.dir/build.make CMakeFiles/cmTC_3de26.dir/build
+        make[4]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU'
+        Building CXX object CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o
+        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++   -v -MD -MT CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -c /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
         clang version 14.0.6
         Target: x86_64-unknown-linux-gnu
         Thread model: posix
@@ -67,7 +67,7 @@ events:
         Candidate multilib: .;@m64
         Selected multilib: .;@m64
          (in-process)
-         "/nix/store/k1knnl4zv77as9bg4h5dv2wsgvb8p0zn-clang-14.0.6/bin/clang-14" -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS -nostdsysteminc -resource-dir /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root -dependency-file CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -idirafter /nix/store/vm10zh43xgfxvgrqs8brz6v6xyrq9qin-glibc-2.40-66-dev/include -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0 -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0/x86_64-unknown-linux-gnu -internal-isystem /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root/include -fdeprecated-macro -fdebug-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -x c++ /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+         "/nix/store/k1knnl4zv77as9bg4h5dv2wsgvb8p0zn-clang-14.0.6/bin/clang-14" -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU -nostdsysteminc -resource-dir /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root -dependency-file CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -idirafter /nix/store/vm10zh43xgfxvgrqs8brz6v6xyrq9qin-glibc-2.40-66-dev/include -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0 -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0/x86_64-unknown-linux-gnu -internal-isystem /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root/include -fdeprecated-macro -fdebug-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -x c++ /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 14.0.6 based upon LLVM 14.0.6 default target x86_64-unknown-linux-gnu
         #include "..." search starts here:
         #include <...> search starts here:
@@ -76,8 +76,8 @@ events:
          /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root/include
          /nix/store/vm10zh43xgfxvgrqs8brz6v6xyrq9qin-glibc-2.40-66-dev/include
         End of search list.
-        Linking CXX executable cmTC_baf63
-        /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E cmake_link_script CMakeFiles/cmTC_baf63.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_3de26
+        /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3de26.dir/link.txt --verbose=1
         clang version 14.0.6
         Target: x86_64-unknown-linux-gnu
         Thread model: posix
@@ -86,11 +86,11 @@ events:
         Selected GCC installation: /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0
         Candidate multilib: .;@m64
         Selected multilib: .;@m64
-         "/nix/store/glqxq6b8k39lsskswyc56g1a0s6hdlwy-binutils-wrapper-2.44/bin/ld" --eh-frame-hdr -m elf_x86_64 -o cmTC_baf63 /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crt1.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crti.o /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtbegin.o -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib -L/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/nix/store/6vzcxjxa2wlh3p9f5nhbk62bl3q313ri-gcc-14.3.0-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0//lib -L/nix/store/fxwmabprl1nyxskbrygqlaps5kwg3fjv-gcc-14.3.0-libgcc/lib -L/nix/store/j3762qf4wcaahpzapvz6q8964d4b983x-clang-14.0.6-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/lib -L/usr/lib -dynamic-linker=/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/ld-linux-x86-64.so.2 -v CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtend.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crtn.o
+         "/nix/store/glqxq6b8k39lsskswyc56g1a0s6hdlwy-binutils-wrapper-2.44/bin/ld" --eh-frame-hdr -m elf_x86_64 -o cmTC_3de26 /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crt1.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crti.o /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtbegin.o -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib -L/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/nix/store/6vzcxjxa2wlh3p9f5nhbk62bl3q313ri-gcc-14.3.0-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0//lib -L/nix/store/fxwmabprl1nyxskbrygqlaps5kwg3fjv-gcc-14.3.0-libgcc/lib -L/nix/store/j3762qf4wcaahpzapvz6q8964d4b983x-clang-14.0.6-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/lib -L/usr/lib -dynamic-linker=/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/ld-linux-x86-64.so.2 -v CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtend.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crtn.o
         GNU ld (GNU Binutils) 2.44
-        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++ -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib -v -Wl,-v CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_baf63
-        make[4]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS'
-        make[3]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS'
+        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++ -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib -v -Wl,-v CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_3de26
+        make[4]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU'
+        make[3]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU'
         
       exitCode: 0
   -
@@ -125,14 +125,14 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
-        ignore line: [Change Dir: '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS']
+        ignore line: [Change Dir: '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU']
         ignore line: []
-        ignore line: [Run Build Command(s): /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E env VERBOSE=1 /nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make -f Makefile cmTC_baf63/fast]
-        ignore line: [make[3]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS']
-        ignore line: [/nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make  -f CMakeFiles/cmTC_baf63.dir/build.make CMakeFiles/cmTC_baf63.dir/build]
-        ignore line: [make[4]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS']
-        ignore line: [Building CXX object CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++   -v -MD -MT CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -c /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E env VERBOSE=1 /nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make -f Makefile cmTC_3de26/fast]
+        ignore line: [make[3]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU']
+        ignore line: [/nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make  -f CMakeFiles/cmTC_3de26.dir/build.make CMakeFiles/cmTC_3de26.dir/build]
+        ignore line: [make[4]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU']
+        ignore line: [Building CXX object CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++   -v -MD -MT CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -c /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang version 14.0.6]
         ignore line: [Target: x86_64-unknown-linux-gnu]
         ignore line: [Thread model: posix]
@@ -144,7 +144,7 @@ events:
         ignore line: [Selected multilib: .]
         ignore line: [@m64]
         ignore line: [ (in-process)]
-        ignore line: [ "/nix/store/k1knnl4zv77as9bg4h5dv2wsgvb8p0zn-clang-14.0.6/bin/clang-14" -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS -nostdsysteminc -resource-dir /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root -dependency-file CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -idirafter /nix/store/vm10zh43xgfxvgrqs8brz6v6xyrq9qin-glibc-2.40-66-dev/include -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0 -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0/x86_64-unknown-linux-gnu -internal-isystem /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root/include -fdeprecated-macro -fdebug-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gAlVpS -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -x c++ /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/nix/store/k1knnl4zv77as9bg4h5dv2wsgvb8p0zn-clang-14.0.6/bin/clang-14" -cc1 -triple x86_64-unknown-linux-gnu -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu x86-64 -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debugger-tuning=gdb -v -fcoverage-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU -nostdsysteminc -resource-dir /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root -dependency-file CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -idirafter /nix/store/vm10zh43xgfxvgrqs8brz6v6xyrq9qin-glibc-2.40-66-dev/include -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0 -isystem /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/include/c++/14.3.0/x86_64-unknown-linux-gnu -internal-isystem /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root/include -fdeprecated-macro -fdebug-compilation-dir=/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-neUoSU -ferror-limit 19 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -x c++ /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 14.0.6 based upon LLVM 14.0.6 default target x86_64-unknown-linux-gnu]
         ignore line: [#include "..." search starts here:]
         ignore line: [#include <...> search starts here:]
@@ -153,8 +153,8 @@ events:
         ignore line: [ /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/resource-root/include]
         ignore line: [ /nix/store/vm10zh43xgfxvgrqs8brz6v6xyrq9qin-glibc-2.40-66-dev/include]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_baf63]
-        ignore line: [/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E cmake_link_script CMakeFiles/cmTC_baf63.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_3de26]
+        ignore line: [/nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3de26.dir/link.txt --verbose=1]
         ignore line: [clang version 14.0.6]
         ignore line: [Target: x86_64-unknown-linux-gnu]
         ignore line: [Thread model: posix]
@@ -165,13 +165,13 @@ events:
         ignore line: [@m64]
         ignore line: [Selected multilib: .]
         ignore line: [@m64]
-        link line: [ "/nix/store/glqxq6b8k39lsskswyc56g1a0s6hdlwy-binutils-wrapper-2.44/bin/ld" --eh-frame-hdr -m elf_x86_64 -o cmTC_baf63 /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crt1.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crti.o /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtbegin.o -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib -L/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/nix/store/6vzcxjxa2wlh3p9f5nhbk62bl3q313ri-gcc-14.3.0-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0//lib -L/nix/store/fxwmabprl1nyxskbrygqlaps5kwg3fjv-gcc-14.3.0-libgcc/lib -L/nix/store/j3762qf4wcaahpzapvz6q8964d4b983x-clang-14.0.6-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/lib -L/usr/lib -dynamic-linker=/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/ld-linux-x86-64.so.2 -v CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtend.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crtn.o]
+        link line: [ "/nix/store/glqxq6b8k39lsskswyc56g1a0s6hdlwy-binutils-wrapper-2.44/bin/ld" --eh-frame-hdr -m elf_x86_64 -o cmTC_3de26 /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crt1.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crti.o /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtbegin.o -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib -L/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/nix/store/6vzcxjxa2wlh3p9f5nhbk62bl3q313ri-gcc-14.3.0-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0//lib -L/nix/store/fxwmabprl1nyxskbrygqlaps5kwg3fjv-gcc-14.3.0-libgcc/lib -L/nix/store/j3762qf4wcaahpzapvz6q8964d4b983x-clang-14.0.6-lib/lib -L/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0 -L/lib/x86_64-linux-gnu -L/lib/../lib64 -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib64 -L/lib -L/usr/lib -dynamic-linker=/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/ld-linux-x86-64.so.2 -v CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtend.o /nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crtn.o]
           arg [/nix/store/glqxq6b8k39lsskswyc56g1a0s6hdlwy-binutils-wrapper-2.44/bin/ld] ==> ignore
           arg [--eh-frame-hdr] ==> ignore
           arg [-m] ==> ignore
           arg [elf_x86_64] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_baf63] ==> ignore
+          arg [cmTC_3de26] ==> ignore
           arg [/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crt1.o] ==> obj [/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crt1.o]
           arg [/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crti.o] ==> obj [/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/crti.o]
           arg [/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtbegin.o] ==> obj [/nix/store/xvqbvva4djgyascjsnki6354422n4msk-gcc-14.3.0/lib/gcc/x86_64-unknown-linux-gnu/14.3.0/crtbegin.o]
@@ -194,7 +194,7 @@ events:
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-dynamic-linker=/nix/store/g2jzxk3s7cnkhh8yq55l4fbvf639zy37-glibc-2.40-66/lib/ld-linux-x86-64.so.2] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_baf63.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_3de26.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -249,8 +249,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm"
-      binary: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm"
+      source: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai"
+      binary: "/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai"
     cmakeVariables:
       CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
       CMAKE_CXX_FLAGS: ""
@@ -261,19 +261,19 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm'
+        Change Dir: '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai'
         
-        Run Build Command(s): /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E env VERBOSE=1 /nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make -f Makefile cmTC_7f93c/fast
-        make[3]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm'
-        /nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/make  -f CMakeFiles/cmTC_7f93c.dir/build.make CMakeFiles/cmTC_7f93c.dir/build
-        make[4]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm'
-        Building CXX object CMakeFiles/cmTC_7f93c.dir/src.cxx.o
-        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -fPIE -MD -MT CMakeFiles/cmTC_7f93c.dir/src.cxx.o -MF CMakeFiles/cmTC_7f93c.dir/src.cxx.o.d -o CMakeFiles/cmTC_7f93c.dir/src.cxx.o -c /home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm/src.cxx
-        Linking CXX executable cmTC_7f93c
-        /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7f93c.dir/link.txt --verbose=1
-        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++ -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib  CMakeFiles/cmTC_7f93c.dir/src.cxx.o -o cmTC_7f93c
-        make[4]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm'
-        make[3]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-hh9cOm'
+        Run Build Command(s): /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E env VERBOSE=1 /nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make -f Makefile cmTC_059d7/fast
+        make[3]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai'
+        /nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/make  -f CMakeFiles/cmTC_059d7.dir/build.make CMakeFiles/cmTC_059d7.dir/build
+        make[4]: Entering directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai'
+        Building CXX object CMakeFiles/cmTC_059d7.dir/src.cxx.o
+        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -fPIE -MD -MT CMakeFiles/cmTC_059d7.dir/src.cxx.o -MF CMakeFiles/cmTC_059d7.dir/src.cxx.o.d -o CMakeFiles/cmTC_059d7.dir/src.cxx.o -c /home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai/src.cxx
+        Linking CXX executable cmTC_059d7
+        /nix/store/29ax4k0a83zhz43lb73cv610d95wdsx1-cmake-3.31.6/bin/cmake -E cmake_link_script CMakeFiles/cmTC_059d7.dir/link.txt --verbose=1
+        /nix/store/gnqvmr5fm2lpaq767834xc42z1qgx5ka-clang-wrapper-14.0.6/bin/c++ -L/nix/store/5xmcl9wr18g6ym3dh3363hv8hp6jyxqd-openssl-3.4.1/lib -L/nix/store/73lnzj0ghhm9n7zn7z565iyvavq7zwzw-openssl-3.4.1-debug/lib -L/nix/store/0225zs9jl9s2y3ai1arbg0h9z7z4bmfi-openssl-3.4.1-dev/lib -L/nix/store/5jy0ic9frpsp5pvck2n6hha3391z8faa-cmake-3.31.6-debug/lib  CMakeFiles/cmTC_059d7.dir/src.cxx.o -o cmTC_059d7
+        make[4]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai'
+        make[3]: Leaving directory '/home/runner/workspace/build/paho-mqtt-cpp-prefix/src/paho-mqtt-cpp-build/CMakeFiles/CMakeScratch/TryCompile-gPFZai'
         
       exitCode: 0
 ...

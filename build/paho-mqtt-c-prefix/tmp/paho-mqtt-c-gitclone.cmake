@@ -35,7 +35,7 @@ set(error_code 1)
 set(number_of_tries 0)
 while(error_code AND number_of_tries LESS 3)
   execute_process(
-    COMMAND "/nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/git"
+    COMMAND "/nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/git"
             clone --no-checkout --config "advice.detachedHead=false" "https://github.com/eclipse/paho.mqtt.c.git" "paho-mqtt-c"
     WORKING_DIRECTORY "/home/runner/workspace/build/paho-mqtt-c-prefix/src"
     RESULT_VARIABLE error_code
@@ -51,7 +51,7 @@ if(error_code)
 endif()
 
 execute_process(
-  COMMAND "/nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/git"
+  COMMAND "/nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/git"
           checkout "v1.3.13" --
   WORKING_DIRECTORY "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c"
   RESULT_VARIABLE error_code
@@ -64,7 +64,7 @@ endif()
 set(init_submodules TRUE)
 if(init_submodules)
   execute_process(
-    COMMAND "/nix/store/w4wqvgsxhk0j4k1drkamy4lfk8ibh152-replit-runtime-path/bin/git" 
+    COMMAND "/nix/store/d6aggwyz4bp11k262qfhxsp8a4n3x0ym-replit-runtime-path/bin/git" 
             submodule update --recursive --init 
     WORKING_DIRECTORY "/home/runner/workspace/build/paho-mqtt-c-prefix/src/paho-mqtt-c"
     RESULT_VARIABLE error_code

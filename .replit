@@ -22,6 +22,20 @@ args = "MQTT Client"
 name = "MQTT Client"
 author = "agent"
 
+# 1. Clean up old build files
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "rm -rf build"
+
+# 2. Configure the build directory
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cmake -B build"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cmake --build build"
+
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "./build/mqtt_client"
