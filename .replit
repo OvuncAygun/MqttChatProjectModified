@@ -7,7 +7,7 @@ channel = "stable-25_05"
 packages = ["cmake", "openssl", "pkg-config"]
 
 [workflows]
-runButton = "Project"
+runButton = "Project" #"Run Only" #Switch this for build and run or only run options.
 
 [[workflows.workflow]]
 name = "Project"
@@ -35,6 +35,18 @@ args = "cmake -B build"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "cmake --build build"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "./build/mqtt_client"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[workflows.workflow]]
+name = "Run Only"
+mode = "parallel"
+author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
